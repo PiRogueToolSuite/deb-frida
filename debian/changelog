@@ -1,8 +1,8 @@
-frida (17.32.2~pirogue1) UNRELEASED; urgency=medium
+frida (17.32.2~pirogue1) bookworm; urgency=medium
 
   * New upstream release.
 
- -- Cyril Brulebois <cyril@debamax.com>  Tue, 22 Dec 2026 18:15:31 +0100
+ -- Cyril Brulebois <cyril@debamax.com>  Tue, 22 Dec 2026 18:15:32 +0100
 
 frida (17.32.1~pirogue1) bookworm; urgency=medium
 
